@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django Command Terminal</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'command_core/style.css' %}">
+</head>
+<body>
+    <div class="terminal-container">
+        <div class="terminal-header">
+            <h1>Django Command Terminal</h1>
+        </div>
+        <div id="terminal-output" class="terminal-output"></div>
+        <div class="terminal-input-container">
+            <span id="prompt-path" class="prompt"></span>
+            <input type="text" id="command-input" class="command-input" autofocus>
+        </div>
+    </div>
+    <script src="{% static 'command_core/script.js' %}"></script>
+</body>
+</html>
