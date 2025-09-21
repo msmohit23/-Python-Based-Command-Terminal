@@ -255,8 +255,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ## Contact 📧
 
 **Mohit Saxena**
-- GitHub: [@mohitsaxena](https://github.com/mohitsaxena)
-- Email: [your-email@example.com]
+- GitHub: [@mohitsaxena](https://github.com/msmohit23)
+- Email: [ms2304saxena@gmail.com]
 
 ---
 
